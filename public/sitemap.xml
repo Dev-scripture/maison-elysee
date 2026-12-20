@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://maisonelysee.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://maisonelysee.com/rooms</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://maisonelysee.com/rooms/deluxe-garden-room</loc><priority>0.8</priority></url>
+  <url><loc>https://maisonelysee.com/rooms/executive-ocean-suite</loc><priority>0.8</priority></url>
+  <url><loc>https://maisonelysee.com/rooms/presidential-suite</loc><priority>0.8</priority></url>
+  <url><loc>https://maisonelysee.com/rooms/royal-penthouse</loc><priority>0.8</priority></url>
+  <url><loc>https://maisonelysee.com/rooms/garden-villa</loc><priority>0.8</priority></url>
+  <url><loc>https://maisonelysee.com/rooms/ocean-pavilion</loc><priority>0.8</priority></url>
+  <url><loc>https://maisonelysee.com/dining</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://maisonelysee.com/experiences</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://maisonelysee.com/gallery</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://maisonelysee.com/about</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://maisonelysee.com/contact</loc><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://maisonelysee.com/book</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://maisonelysee.com/privacy</loc><priority>0.3</priority></url>
+  <url><loc>https://maisonelysee.com/terms</loc><priority>0.3</priority></url>
+</urlset>

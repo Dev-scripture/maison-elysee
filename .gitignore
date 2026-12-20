@@ -1,0 +1,23 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# Local data and uploaded files
+data/
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Art-direction and QA working files
+.candidates/
+.npm-cache/
+.npm-logs/
+.qa/
+.tmp/
+
+# Logs
+*.log

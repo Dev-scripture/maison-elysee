@@ -1,0 +1,44 @@
+:root {
+  /* Palette */
+  --forest: #172d27;
+  --forest-deep: #0f211c;
+  --forest-soft: #203a32;
+  --ivory: #f5f1e8;
+  --ivory-soft: #fbf8f1;
+  --ivory-deep: #eee7d9;
+  --gold: #b79a68;
+  --gold-soft: #cbb38b;
+  --gold-deep: #7c6538;
+  --beige: #dcd2c1;
+  --charcoal: #252724;
+  --white: #ffffff;
+  --muted: #68665c;
+  --muted-light: #9b978c;
+  --danger: #8c3b2f;
+
+  --line: rgba(23, 45, 39, 0.16);
+  --line-strong: rgba(23, 45, 39, 0.3);
+  --line-light: rgba(245, 241, 232, 0.2);
+  --line-light-strong: rgba(245, 241, 232, 0.38);
+  --gold-line: rgba(183, 154, 104, 0.55);
+
+  /* Type */
+  --serif: 'Cormorant Garamond', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --sans: 'Manrope', 'Helvetica Neue', Arial, sans-serif;
+
+  /* Layout */
+  --container: 1440px;
+  --container-narrow: 1080px;
+  --gutter: clamp(1.25rem, 4.4vw, 5.5rem);
+  --nav-height: 5.75rem;
+  --section-y: clamp(5rem, 9vw, 9.5rem);
+  --grid-gap: clamp(1.25rem, 2.6vw, 2.5rem);
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-soft: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration: 0.7s;
+
+  --shadow-soft: 0 40px 90px -55px rgba(15, 33, 28, 0.55);
+  --shadow-card: 0 24px 60px -40px rgba(15, 33, 28, 0.45);
+}

@@ -1,0 +1,1051 @@
+/* ============================================================
+   Responsive rules
+   ============================================================ */
+
+@media (max-width: 1240px) {
+  .nav-links {
+    gap: 1.25rem;
+  }
+
+  .rooms-feature__item:nth-child(2) {
+    margin-top: 3rem;
+  }
+
+  .hero__meta {
+    display: none;
+  }
+}
+
+@media (max-width: 1100px) {
+  .nav-inner {
+    grid-template-columns: auto 1fr;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .nav-actions {
+    grid-column: 2;
+    justify-self: end;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .welcome__top,
+  .dining-feature__top,
+  .rooms-page__intro,
+  .dining-page__intro,
+  .exp-page__intro,
+  .gallery-page__intro,
+  .about-intro,
+  .exp-intro__content {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .welcome__copy,
+  .dining-feature__intro,
+  .rooms-page__intro p,
+  .dining-page__intro p,
+  .exp-page__intro p,
+  .gallery-page__intro p,
+  .about-intro p {
+    max-width: 56ch;
+  }
+
+  .welcome__gallery {
+    margin-top: 3rem;
+  }
+
+  .rooms-feature__item:nth-child(1) {
+    grid-column: 1 / 8;
+  }
+
+  .rooms-feature__item:nth-child(2) {
+    grid-column: 8 / 13;
+    margin-top: 2.5rem;
+  }
+
+  .rooms-feature__item:nth-child(3) {
+    grid-column: 1 / 6;
+    margin-top: 0;
+  }
+
+  .rooms-feature__item:nth-child(4) {
+    grid-column: 7 / 13;
+    margin-top: 2rem;
+  }
+
+  .dining-card:nth-child(1) {
+    grid-column: 1 / 7;
+  }
+
+  .dining-card:nth-child(2) {
+    grid-column: 8 / 13;
+    margin-top: 3rem;
+  }
+
+  .dining-card:nth-child(3) {
+    grid-column: 2 / 12;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .dining-card:nth-child(3) .media {
+    aspect-ratio: 16 / 9;
+  }
+
+  .exp-tile:nth-child(1) {
+    grid-column: 1 / 6;
+  }
+
+  .exp-tile:nth-child(2) {
+    grid-column: 7 / 13;
+  }
+
+  .exp-tile:nth-child(3) {
+    grid-column: 1 / 8;
+  }
+
+  .exp-tile:nth-child(4) {
+    grid-column: 9 / 13;
+  }
+
+  .exp-tile:nth-child(5) {
+    grid-column: 1 / 6;
+  }
+
+  .exp-tile:nth-child(6) {
+    grid-column: 7 / 13;
+  }
+
+  .room-detail {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-card {
+    position: static;
+    max-width: 30rem;
+  }
+
+  .restaurant {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .restaurant:nth-child(even) .restaurant__media {
+    order: 0;
+  }
+
+  .restaurant__media {
+    max-width: 38rem;
+  }
+
+  .restaurant__media .media:first-child {
+    aspect-ratio: 16 / 10;
+  }
+
+  .restaurant__media .media:last-child {
+    width: 38%;
+    margin-top: -4rem;
+  }
+
+  .exp-detail {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .exp-detail:nth-child(even) .exp-detail__media {
+    order: 0;
+  }
+
+  .exp-detail__media {
+    max-width: 40rem;
+  }
+
+  .exp-detail__media .media {
+    aspect-ratio: 16 / 10;
+  }
+
+  .about-story__copy {
+    grid-column: 1 / 7;
+  }
+
+  .about-story__pull {
+    grid-column: 8 / 13;
+  }
+
+  .contact-page {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-page__aside {
+    position: static;
+    max-width: 34rem;
+  }
+
+  .contact-directions,
+  .about-sustainability {
+    grid-template-columns: 1fr;
+  }
+
+  .book-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .book-summary {
+    position: static;
+    order: 2;
+  }
+
+  .account-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .account-profile {
+    max-width: 30rem;
+  }
+
+  .auth {
+    grid-template-columns: 1fr;
+  }
+
+  .auth__aside {
+    display: none;
+  }
+
+  .auth__main {
+    min-height: 100svh;
+  }
+
+  .auth__back {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  :root {
+    --nav-height: 5.25rem;
+  }
+
+  .hero {
+    min-height: 94svh;
+    padding-bottom: 10rem;
+  }
+
+  .hero__title {
+    font-size: clamp(3rem, 9.4vw, 5.6rem);
+    max-width: 12ch;
+  }
+
+  .hero-booking-wrap {
+    margin-top: -4rem;
+  }
+
+  .booking-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .booking-bar__field {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .booking-bar__field:nth-child(2n) {
+    border-right: 0;
+  }
+
+  .booking-bar__field:nth-last-of-type(-n + 2) {
+    border-bottom: 0;
+  }
+
+  .booking-bar__submit {
+    grid-column: 1 / -1;
+    min-height: 3.2rem;
+  }
+
+  .booking-bar__note {
+    display: none;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .stat:nth-child(3) {
+    border-left: 0;
+    padding-left: 0;
+  }
+
+  .stat:nth-child(-n + 2) {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .welcome__gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .welcome__image-a {
+    grid-column: 1 / -1;
+  }
+
+  .welcome__image-b {
+    grid-column: 1 / 2;
+    margin-top: 0;
+  }
+
+  .welcome__note {
+    grid-column: 2 / 3;
+    align-self: center;
+    padding: 0;
+  }
+
+  .rooms-feature__grid {
+    gap: 2.5rem 1rem;
+  }
+
+  .rooms-feature__item:nth-child(1),
+  .rooms-feature__item:nth-child(2) {
+    grid-column: 1 / 7;
+    margin-top: 0;
+  }
+
+  .rooms-feature__item:nth-child(2) {
+    grid-column: 7 / 13;
+    margin-top: 2.5rem;
+  }
+
+  .rooms-feature__item:nth-child(3) {
+    grid-column: 1 / 7;
+  }
+
+  .rooms-feature__item:nth-child(4) {
+    grid-column: 7 / 13;
+    margin-top: 2.5rem;
+  }
+
+  .rooms-feature__item:nth-child(1) .media,
+  .rooms-feature__item:nth-child(3) .media {
+    aspect-ratio: 3 / 4;
+  }
+
+  .rooms-feature__item:nth-child(2) .media,
+  .rooms-feature__item:nth-child(4) .media {
+    aspect-ratio: 3 / 4;
+  }
+
+  .room-card__foot {
+    flex-wrap: wrap;
+  }
+
+  .room-card__actions {
+    gap: 0.75rem;
+  }
+
+  .room-card__actions .text-link {
+    font-size: 0.54rem;
+  }
+
+  .dining-feature__grid {
+    gap: 2.5rem 1rem;
+  }
+
+  .dining-card:nth-child(1),
+  .dining-card:nth-child(2) {
+    grid-column: 1 / 7;
+    margin-top: 0;
+  }
+
+  .dining-card:nth-child(2) {
+    grid-column: 7 / 13;
+    margin-top: 2.5rem;
+  }
+
+  .dining-card:nth-child(3) {
+    grid-column: 1 / -1;
+    margin-top: 1rem;
+  }
+
+  .dining-card:nth-child(1) .media,
+  .dining-card:nth-child(2) .media {
+    aspect-ratio: 3 / 4;
+  }
+
+  .exp-mosaic {
+    gap: 1rem;
+  }
+
+  .exp-tile {
+    aspect-ratio: 4 / 5 !important;
+  }
+
+  .exp-tile__desc {
+    opacity: 1;
+    transform: none;
+  }
+
+  .gallery-feature__grid {
+    gap: 1rem;
+  }
+
+  .gallery-feature__item:nth-child(1) {
+    grid-column: 1 / 7;
+  }
+
+  .gallery-feature__item:nth-child(2) {
+    grid-column: 8 / 13;
+    margin-top: 2rem;
+  }
+
+  .gallery-feature__item:nth-child(3) {
+    grid-column: 1 / 5;
+    margin-top: 1rem;
+  }
+
+  .gallery-feature__item:nth-child(4) {
+    grid-column: 6 / 9;
+    margin-top: 3rem;
+  }
+
+  .gallery-feature__item:nth-child(5) {
+    grid-column: 9 / 13;
+    margin-top: 1rem;
+  }
+
+  .gallery-feature__item:nth-child(6) {
+    grid-column: 3 / 8;
+    margin-top: 2rem;
+  }
+
+  .room-specs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .room-specs__item:nth-child(4) {
+    border-left: 0;
+    padding-left: 0;
+  }
+
+  .room-specs__item:nth-child(-n + 3) {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .related-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .timeline {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+
+  .timeline__item:nth-child(odd) {
+    padding-right: 1.5rem;
+  }
+
+  .values {
+    grid-template-columns: 1fr;
+  }
+
+  .value + .value {
+    border-left: 0;
+    border-top: 1px solid var(--line-light);
+    padding-left: 0;
+    padding-top: 1.5rem;
+  }
+
+  .exp-page__cta {
+    grid-template-columns: 1fr;
+    justify-items: start;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .footer-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+  }
+
+  .book-room {
+    grid-template-columns: 8rem minmax(0, 1fr);
+  }
+
+  .book-room__right {
+    grid-column: 1 / -1;
+    grid-template-columns: 1fr auto;
+    justify-items: start;
+    align-items: center;
+    text-align: left;
+    border-top: 1px solid var(--line);
+    padding-top: 0.75rem;
+  }
+
+  .account-booking {
+    grid-template-columns: 7rem minmax(0, 1fr);
+  }
+
+  .account-booking__right {
+    grid-column: 1 / -1;
+    justify-items: start;
+    text-align: left;
+    border-top: 1px solid var(--line);
+    padding-top: 0.75rem;
+  }
+
+  .gallery-page__grid {
+    columns: 2;
+  }
+
+  .confirmation__rows {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  :root {
+    --section-y: 4.25rem;
+    --grid-gap: 1rem;
+  }
+
+  .nav-book {
+    display: none;
+  }
+
+  .site-header {
+    height: 4.75rem;
+  }
+
+  .nav-toggle {
+    width: 3rem;
+    height: 3rem;
+  }
+
+  .field input,
+  .field select,
+  .field textarea,
+  .booking-bar__field input,
+  .booking-bar__field select,
+  .newsletter input {
+    font-size: 16px;
+  }
+
+  .logo__word {
+    font-size: 1rem;
+    letter-spacing: 0.13em;
+  }
+
+  .logo__place {
+    font-size: 0.42rem;
+    letter-spacing: 0.32em;
+  }
+
+  .hero {
+    min-height: 92svh;
+    padding-top: calc(var(--nav-height) + 3rem);
+    padding-bottom: 8.5rem;
+  }
+
+  .hero__title {
+    font-size: clamp(2.9rem, 11vw, 4.2rem);
+    line-height: 0.92;
+  }
+
+  .hero__sub {
+    font-size: 0.92rem;
+    max-width: 38ch;
+  }
+
+  .hero__actions {
+    gap: 0.6rem;
+  }
+
+  .hero__actions .btn {
+    flex: 1 1 100%;
+  }
+
+  .hero__scroll {
+    display: none;
+  }
+
+  .hero-booking-wrap {
+    margin-top: -3.25rem;
+  }
+
+  .booking-bar {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .booking-bar__field {
+    padding: 0.85rem 0.9rem 0.8rem;
+  }
+
+  .booking-bar__field label {
+    font-size: 0.47rem;
+    letter-spacing: 0.18em;
+  }
+
+  .booking-bar__field input,
+  .booking-bar__field select {
+    font-size: 0.82rem;
+  }
+
+  .booking-bar__submit {
+    font-size: 0.56rem;
+    padding: 1rem;
+  }
+
+  .section-head {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    align-items: start;
+  }
+
+  .section-head__aside {
+    justify-self: start;
+    max-width: 48ch;
+  }
+
+  .welcome__heading {
+    font-size: clamp(2.5rem, 9vw, 3.4rem);
+  }
+
+  .welcome__copy p:first-child {
+    font-size: 1.15rem;
+  }
+
+  .stats {
+    margin-top: 2.5rem;
+  }
+
+  .stat {
+    padding: 1.25rem 1rem;
+  }
+
+  .rooms-feature__item:nth-child(n) {
+    grid-column: 1 / -1;
+    margin-top: 0;
+  }
+
+  .rooms-feature__item:nth-child(n) .media {
+    aspect-ratio: 4 / 5;
+  }
+
+  .rooms-feature__item:nth-child(2) .media,
+  .rooms-feature__item:nth-child(4) .media {
+    aspect-ratio: 16 / 10;
+  }
+
+  .dining-card:nth-child(n) {
+    grid-column: 1 / -1;
+    margin-top: 0;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .dining-card:nth-child(n) .media {
+    aspect-ratio: 16 / 10;
+  }
+
+  .dining-card:nth-child(2) {
+    margin-top: 2.5rem;
+  }
+
+  .dining-chef {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .exp-intro {
+    min-height: 70vh;
+  }
+
+  .exp-intro h2 {
+    font-size: clamp(2.6rem, 10vw, 3.8rem);
+  }
+
+  .exp-mosaic {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .exp-tile:nth-child(n) {
+    grid-column: 1 / -1;
+    margin-top: 0;
+    aspect-ratio: 4 / 3 !important;
+  }
+
+  .gallery-feature__item:nth-child(n) {
+    grid-column: 1 / -1;
+    margin-top: 0;
+  }
+
+  .gallery-feature__item:nth-child(n) .media {
+    aspect-ratio: 16 / 10;
+  }
+
+  .testimonial__quote {
+    font-size: clamp(1.4rem, 6vw, 1.9rem);
+  }
+
+  .final-cta h2 {
+    font-size: clamp(2.4rem, 9vw, 3.4rem);
+  }
+
+  .rooms-page__intro,
+  .dining-page__intro,
+  .exp-page__intro,
+  .gallery-page__intro,
+  .about-intro {
+    padding-block: 2.5rem;
+  }
+
+  .rooms-toolbar {
+    position: static;
+  }
+
+  .filter-bar {
+    align-items: flex-start;
+  }
+
+  .filter-bar__right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .room-row {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding-block: 2.25rem;
+  }
+
+  .room-row:nth-child(even) .room-row__media {
+    order: 0;
+  }
+
+  .room-row__specs {
+    gap: 0.75rem 1rem;
+  }
+
+  .room-row__foot {
+    align-items: flex-start;
+  }
+
+  .room-row__actions {
+    width: 100%;
+  }
+
+  .room-row__actions .btn {
+    flex: 1;
+  }
+
+  .room-hero {
+    min-height: 70vh;
+    padding-top: calc(var(--nav-height) + 3rem);
+  }
+
+  .room-hero h1 {
+    font-size: clamp(2.6rem, 10vw, 4rem);
+  }
+
+  .room-specs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .room-specs__item:nth-child(odd) {
+    border-left: 0;
+    padding-left: 0;
+  }
+
+  .room-specs__item:nth-child(3) {
+    border-left: 0;
+    padding-left: 0;
+  }
+
+  .room-specs__item:nth-child(-n + 4) {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .amenities-list {
+    grid-template-columns: 1fr;
+  }
+
+  .room-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .room-gallery__item:first-child {
+    grid-column: auto;
+  }
+
+  .related-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .restaurant {
+    padding-block: 2.5rem;
+  }
+
+  .restaurant__media .media:first-child {
+    aspect-ratio: 4 / 3;
+  }
+
+  .restaurant__media .media:last-child {
+    width: 46%;
+    margin-top: -2.5rem;
+  }
+
+  .restaurant__meta {
+    grid-template-columns: 1fr;
+  }
+
+  .exp-detail {
+    padding-block: 2.5rem;
+  }
+
+  .exp-anchors {
+    position: static;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    scrollbar-width: none;
+  }
+
+  .exp-anchors::-webkit-scrollbar {
+    display: none;
+  }
+
+  .about-story {
+    grid-template-columns: 1fr;
+  }
+
+  .about-story__image-a,
+  .about-story__image-b,
+  .about-story__copy,
+  .about-story__pull {
+    grid-column: 1 / -1;
+    margin-top: 0;
+  }
+
+  .about-story__image-b {
+    margin-top: 1rem;
+  }
+
+  .about-story__copy {
+    margin-top: 1.5rem;
+  }
+
+  .about-story__pull {
+    margin-top: 1.5rem;
+  }
+
+  .timeline {
+    grid-template-columns: 1fr;
+    border-top: 0;
+    border-left: 1px solid var(--line);
+    padding-left: 1.25rem;
+    gap: 1.75rem;
+  }
+
+  .timeline__item {
+    padding: 0;
+  }
+
+  .timeline__item::before {
+    left: -1.45rem;
+    top: 0.4rem;
+  }
+
+  .contact-page {
+    padding-block: 2.5rem;
+  }
+
+  .contact-page__form {
+    padding: 1.25rem;
+  }
+
+  .contact-directions {
+    padding-block: 2.5rem;
+  }
+
+  .directions-list li {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+
+  .book-head {
+    padding-block: 2rem 1rem;
+  }
+
+  .book-panel {
+    padding: 1.25rem;
+  }
+
+  .book-room {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+  }
+
+  .book-room__media {
+    aspect-ratio: 16 / 9;
+  }
+
+  .book-room__right {
+    grid-column: auto;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .review-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .confirmation {
+    padding-top: 2rem;
+  }
+
+  .confirmation__card {
+    padding: 1.25rem;
+  }
+
+  .confirmation__actions .btn {
+    flex: 1 1 100%;
+  }
+
+  .account-head {
+    padding-block: 2rem;
+  }
+
+  .account-booking {
+    grid-template-columns: 1fr;
+  }
+
+  .account-booking__media {
+    aspect-ratio: 16 / 9;
+  }
+
+  .account-booking__right {
+    grid-column: auto;
+  }
+
+  .footer-columns {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.75rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-legal {
+    gap: 1rem;
+  }
+
+  .gallery-page__grid {
+    columns: 1;
+  }
+
+  .gallery-page__caption {
+    opacity: 1;
+    transform: none;
+  }
+
+  .lightbox {
+    padding: 0.75rem;
+  }
+
+  .lightbox__image {
+    max-height: calc(100vh - 12rem);
+  }
+
+  .lightbox__nav {
+    width: 2.4rem;
+    height: 2.4rem;
+  }
+
+  .lightbox__nav--prev {
+    left: 0;
+  }
+
+  .lightbox__nav--next {
+    right: 0;
+  }
+
+  .lightbox__thumb {
+    width: 3.4rem;
+    height: 2.3rem;
+  }
+
+  .stepper {
+    margin-bottom: 1.5rem;
+  }
+
+  .step {
+    padding: 0.9rem 0.9rem;
+  }
+
+  .step__label {
+    font-size: 0.52rem;
+  }
+
+  .step__num {
+    width: 1.35rem;
+    height: 1.35rem;
+    font-size: 0.52rem;
+  }
+
+  .auth__main {
+    padding-top: calc(var(--nav-height) + 1.5rem);
+  }
+
+  .toast-stack {
+    right: 1rem;
+    left: 1rem;
+    width: auto;
+  }
+}
+
+@media (max-width: 420px) {
+  .logo__word {
+    font-size: 0.9rem;
+  }
+
+  .logo__place {
+    display: none;
+  }
+
+  .hero__title {
+    font-size: 2.7rem;
+  }
+
+  .booking-bar {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-bar__field {
+    border-right: 0;
+  }
+
+  .booking-bar__field:nth-last-of-type(-n + 2) {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .booking-bar__field:last-of-type {
+    border-bottom: 0;
+  }
+
+  .footer-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .section-head__title {
+    margin-top: 0.75rem;
+  }
+}

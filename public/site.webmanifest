@@ -1,0 +1,17 @@
+{
+  "name": "Maison Élysée",
+  "short_name": "Maison Élysée",
+  "description": "A private five-star resort on the island of Mahé, Seychelles.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F1E8",
+  "theme_color": "#172D27",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

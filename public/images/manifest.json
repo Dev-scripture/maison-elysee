@@ -1,0 +1,464 @@
+[
+ {
+  "slug": "hero/maison-elysee",
+  "alt": "Maison \u00c9lys\u00e9e at dusk: a torch-lit pool framed by palms above the Indian Ocean",
+  "source": "https://www.pexels.com/photo/258154/",
+  "width": 2400,
+  "height": 1600
+ },
+ {
+  "slug": "hero/welcome-architecture",
+  "alt": "The Maison's pale stone fa\u00e7ade behind frangipani trees",
+  "source": "https://www.pexels.com/photo/14036452/",
+  "width": 2400,
+  "height": 1622
+ },
+ {
+  "slug": "hero/welcome-interior",
+  "alt": "A quiet guest room corner in warm afternoon light",
+  "source": "https://www.pexels.com/photo/164595/",
+  "width": 2400,
+  "height": 1600
+ },
+ {
+  "slug": "hero/final-cta",
+  "alt": "Sunset reflected in the resort pool beneath palms",
+  "source": "https://www.pexels.com/photo/23696832/",
+  "width": 2400,
+  "height": 1600
+ },
+ {
+  "slug": "rooms/deluxe-garden-room",
+  "alt": "Deluxe Garden Room with sheer curtains and soft daylight",
+  "source": "https://www.pexels.com/photo/7507131/",
+  "width": 2400,
+  "height": 1600
+ },
+ {
+  "slug": "rooms/deluxe-garden-room-2",
+  "alt": "King bed dressed in ivory linen with a book left open",
+  "source": "https://www.pexels.com/photo/22469110/",
+  "width": 2400,
+  "height": 1600
+ },
+ {
+  "slug": "rooms/deluxe-garden-room-3",
+  "alt": "Sunlit corner of the Deluxe Garden Room with garden views",
+  "source": "https://www.pexels.com/photo/34672503/",
+  "width": 2400,
+  "height": 1476
+ },
+ {
+  "slug": "rooms/deluxe-garden-room-bath",
+  "alt": "Marble bathroom with a freestanding bath and soft light",
+  "source": "https://www.pexels.com/photo/36650041/",
+  "width": 2400,
+  "height": 1654
+ },
+ {
+  "slug": "rooms/executive-ocean-suite",
+  "alt": "Executive Ocean Suite bedroom opening to the sea",
+  "source": "https://www.pexels.com/photo/12652920/",
+  "width": 2400,
+  "height": 1600
+ },
+ {
+  "slug": "rooms/executive-ocean-suite-2",
+  "alt": "Sitting area of the Executive Ocean Suite in warm neutrals",
+  "source": "https://www.pexels.com/photo/2725675/",
+  "width": 2400,
+  "height": 1601
+ },
+ {
+  "slug": "rooms/executive-ocean-suite-3",
+  "alt": "Ocean Suite bedroom with a low bed and wide window",
+  "source": "https://www.pexels.com/photo/8134808/",
+  "width": 2400,
+  "height": 1602
+ },
+ {
+  "slug": "rooms/executive-ocean-suite-bath",
+  "alt": "Stone bathroom with a sculptural freestanding tub",
+  "source": "https://www.pexels.com/photo/33529508/",
+  "width": 2400,
+  "height": 1800
+ },
+ {
+  "slug": "rooms/presidential-suite",
+  "alt": "Presidential Suite bedroom with arched windows and timber floors",
+  "source": "https://www.pexels.com/photo/5379062/",
+  "width": 2333,
+  "height": 3500
+ },
+ {
+  "slug": "rooms/presidential-suite-2",
+  "alt": "Formal dining room of the Presidential Suite beneath a chandelier",
+  "source": "https://www.pexels.com/photo/5706134/",
+  "width": 2400,
+  "height": 3600
+ },
+ {
+  "slug": "rooms/presidential-suite-3",
+  "alt": "Second bedroom of the Presidential Suite with twin lamps",
+  "source": "https://www.pexels.com/photo/34628299/",
+  "width": 2400,
+  "height": 1800
+ },
+ {
+  "slug": "rooms/presidential-suite-terrace",
+  "alt": "Terrace loungers overlooking the gardens and sea",
+  "source": "https://www.pexels.com/photo/16849864/",
+  "width": 2400,
+  "height": 3600
+ },
+ {
+  "slug": "rooms/royal-penthouse",
+  "alt": "Royal Penthouse bedroom in warm, low evening light",
+  "source": "https://www.pexels.com/photo/14022458/",
+  "width": 2400,
+  "height": 1605
+ },
+ {
+  "slug": "rooms/royal-penthouse-2",
+  "alt": "Private infinity pool at the edge of the Royal Penthouse terrace",
+  "source": "https://www.pexels.com/photo/261181/",
+  "width": 2400,
+  "height": 1602
+ },
+ {
+  "slug": "rooms/royal-penthouse-3",
+  "alt": "Principal bedroom of the Royal Penthouse with a sea-facing window",
+  "source": "https://www.pexels.com/photo/40756961/",
+  "width": 2400,
+  "height": 3600
+ },
+ {
+  "slug": "rooms/royal-penthouse-terrace",
+  "alt": "Rooftop poolside lounge prepared for sunset",
+  "source": "https://www.pexels.com/photo/2290754/",
+  "width": 2400,
+  "height": 1600
+ },
+ {
+  "slug": "rooms/garden-villa",
+  "alt": "Garden Villa deck and plunge pool among tropical planting",
+  "source": "https://www.pexels.com/photo/41748438/",
+  "width": 2400,
+  "height": 3000
+ },
+ {
+  "slug": "rooms/garden-villa-2",
+  "alt": "Canopy bed beside the Garden Villa pool",
+  "source": "https://www.pexels.com/photo/10610447/",
+  "width": 2400,
+  "height": 3600
+ },
+ {
+  "slug": "rooms/garden-villa-3",
+  "alt": "Light-filled bedroom of the Garden Villa",
+  "source": "https://www.pexels.com/photo/20666872/",
+  "width": 2400,
+  "height": 1600
+ },
+ {
+  "slug": "rooms/garden-villa-pool",
+  "alt": "Private pool and timber gazebo in the villa garden",
+  "source": "https://www.pexels.com/photo/16744881/",
+  "width": 2400,
+  "height": 3600
+ },
+ {
+  "slug": "rooms/ocean-pavilion",
+  "alt": "Ocean Pavilion above the beach at Phuket",
+  "source": "https://www.pexels.com/photo/4089908/",
+  "width": 2400,
+  "height": 1600
+ },
+ {
+  "slug": "rooms/ocean-pavilion-2",
+  "alt": "Sun loungers and calm turquoise water below the Ocean Pavilion",
+  "source": "https://www.pexels.com/photo/14012235/",
+  "width": 2400,
+  "height": 1601
+ },
+ {
+  "slug": "rooms/ocean-pavilion-3",
+  "alt": "Outdoor bath surrounded by tropical plants",
+  "source": "https://www.pexels.com/photo/30921882/",
+  "width": 2327,
+  "height": 3491
+ },
+ {
+  "slug": "rooms/ocean-pavilion-deck",
+  "alt": "Hammock strung between palms on the private beach",
+  "source": "https://www.pexels.com/photo/14024991/",
+  "width": 2400,
+  "height": 1601
+ },
+ {
+  "slug": "dining/elysee-restaurant",
+  "alt": "\u00c9lys\u00e9e Restaurant at candlelight, tables dressed in white linen",
+  "source": "https://www.pexels.com/photo/941861/",
+  "width": 2400,
+  "height": 1350
+ },
+ {
+  "slug": "dining/elysee-restaurant-2",
+  "alt": "A tasting course of local seafood plated on marble",
+  "source": "https://www.pexels.com/photo/6327536/",
+  "width": 2400,
+  "height": 1600
+ },
+ {
+  "slug": "dining/le-jardin",
+  "alt": "Le Jardin's timber dining room surrounded by foliage",
+  "source": "https://www.pexels.com/photo/32568165/",
+  "width": 2400,
+  "height": 1800
+ },
+ {
+  "slug": "dining/le-jardin-2",
+  "alt": "Garden table set with wine glasses and shared plates",
+  "source": "https://www.pexels.com/photo/33144658/",
+  "width": 2400,
+  "height": 1600
+ },
+ {
+  "slug": "dining/azure-lounge",
+  "alt": "Azure Lounge dining terrace above the pool at golden hour",
+  "source": "https://www.pexels.com/photo/25358051/",
+  "width": 2400,
+  "height": 1598
+ },
+ {
+  "slug": "dining/azure-lounge-2",
+  "alt": "Poolside dining room with long tables and low light",
+  "source": "https://www.pexels.com/photo/2290740/",
+  "width": 2400,
+  "height": 1600
+ },
+ {
+  "slug": "dining/dining-hero",
+  "alt": "The dining room before service, glassware catching the light",
+  "source": "https://www.pexels.com/photo/20184687/",
+  "width": 2400,
+  "height": 3598
+ },
+ {
+  "slug": "dining/chef",
+  "alt": "A delicate seafood course finished with herbs",
+  "source": "https://www.pexels.com/photo/6845341/",
+  "width": 2400,
+  "height": 1600
+ },
+ {
+  "slug": "experiences/spa",
+  "alt": "Outdoor spa pavilion with a linen-draped massage table",
+  "source": "https://www.pexels.com/photo/6127261/",
+  "width": 2400,
+  "height": 3600
+ },
+ {
+  "slug": "experiences/spa-2",
+  "alt": "Spa treatment room lit by lanterns",
+  "source": "https://www.pexels.com/photo/35546242/",
+  "width": 1706,
+  "height": 2560
+ },
+ {
+  "slug": "experiences/pool",
+  "alt": "The estate's infinity pool meeting the ocean horizon",
+  "source": "https://www.pexels.com/photo/6774097/",
+  "width": 2400,
+  "height": 1600
+ },
+ {
+  "slug": "experiences/beach",
+  "alt": "White sand and turquoise water at the private beach",
+  "source": "https://www.pexels.com/photo/13081450/",
+  "width": 2400,
+  "height": 1800
+ },
+ {
+  "slug": "experiences/wellness",
+  "alt": "The estate gym with timber floors and morning light",
+  "source": "https://www.pexels.com/photo/4716816/",
+  "width": 2400,
+  "height": 1600
+ },
+ {
+  "slug": "experiences/events",
+  "alt": "Long banquet table dressed for a private celebration",
+  "source": "https://www.pexels.com/photo/17001729/",
+  "width": 2400,
+  "height": 1600
+ },
+ {
+  "slug": "experiences/private-dining",
+  "alt": "Private dining table with seafood, wine and candles",
+  "source": "https://www.pexels.com/photo/36694456/",
+  "width": 2400,
+  "height": 1545
+ },
+ {
+  "slug": "experiences/experiences-hero",
+  "alt": "Turquoise infinity pool above the reef",
+  "source": "https://www.pexels.com/photo/9845436/",
+  "width": 2400,
+  "height": 1600
+ },
+ {
+  "slug": "gallery/architecture",
+  "alt": "The Maison's architecture reflected in a still garden pond",
+  "source": "https://www.pexels.com/photo/14036444/",
+  "width": 2400,
+  "height": 1601
+ },
+ {
+  "slug": "gallery/pool",
+  "alt": "Infinity pool blending into the ocean horizon",
+  "source": "https://www.pexels.com/photo/13114888/",
+  "width": 2400,
+  "height": 1600
+ },
+ {
+  "slug": "gallery/suite",
+  "alt": "A suite in beige and ivory, made up for the evening",
+  "source": "https://www.pexels.com/photo/35747339/",
+  "width": 2400,
+  "height": 1836
+ },
+ {
+  "slug": "gallery/dining",
+  "alt": "Table set with crystal, linen and a single stem",
+  "source": "https://www.pexels.com/photo/17057034/",
+  "width": 2400,
+  "height": 1600
+ },
+ {
+  "slug": "gallery/spa",
+  "alt": "Heated stone loungers in the spa's quiet room",
+  "source": "https://www.pexels.com/photo/7031707/",
+  "width": 2400,
+  "height": 1602
+ },
+ {
+  "slug": "gallery/beach",
+  "alt": "Palm shadows on the beach at sunrise",
+  "source": "https://www.pexels.com/photo/14923408/",
+  "width": 2400,
+  "height": 1600
+ },
+ {
+  "slug": "gallery/garden",
+  "alt": "A stone path winding through the frangipani garden",
+  "source": "https://www.pexels.com/photo/34056729/",
+  "width": 2400,
+  "height": 1597
+ },
+ {
+  "slug": "gallery/lobby",
+  "alt": "The lobby's modern colonnade and reflecting floor",
+  "source": "https://www.pexels.com/photo/2869215/",
+  "width": 2400,
+  "height": 1627
+ },
+ {
+  "slug": "gallery/cocktails",
+  "alt": "Tropical cocktails on the Azure Lounge terrace",
+  "source": "https://www.pexels.com/photo/24868933/",
+  "width": 2400,
+  "height": 1601
+ },
+ {
+  "slug": "gallery/bath",
+  "alt": "A guest bathroom with a garden view",
+  "source": "https://www.pexels.com/photo/34684021/",
+  "width": 2400,
+  "height": 3600
+ },
+ {
+  "slug": "gallery/dinner",
+  "alt": "An intimate dinner in the oceanfront pavilion",
+  "source": "https://www.pexels.com/photo/30455712/",
+  "width": 2400,
+  "height": 1602
+ },
+ {
+  "slug": "gallery/sunset",
+  "alt": "Beach umbrellas at sunset, the tide going out",
+  "source": "https://www.pexels.com/photo/29766360/",
+  "width": 2400,
+  "height": 1351
+ },
+ {
+  "slug": "pages/rooms-hero",
+  "alt": "A guest room at the Maison, dressed in warm neutrals",
+  "source": "https://www.pexels.com/photo/34645131/",
+  "width": 2400,
+  "height": 1519
+ },
+ {
+  "slug": "pages/dining-hero",
+  "alt": "An elegant dining table set with wine and a tasting menu",
+  "source": "https://www.pexels.com/photo/33033815/",
+  "width": 2400,
+  "height": 1600
+ },
+ {
+  "slug": "pages/gallery-hero",
+  "alt": "The infinity pool at midday, turquoise water meeting the sky",
+  "source": "https://www.pexels.com/photo/5362213/",
+  "width": 2400,
+  "height": 1800
+ },
+ {
+  "slug": "pages/about-hero",
+  "alt": "The resort's white fa\u00e7ades framed by palms",
+  "source": "https://www.pexels.com/photo/38406260/",
+  "width": 2400,
+  "height": 1600
+ },
+ {
+  "slug": "pages/contact-hero",
+  "alt": "The entrance hall with columns and potted palms",
+  "source": "https://www.pexels.com/photo/1460138/",
+  "width": 2400,
+  "height": 1600
+ },
+ {
+  "slug": "pages/book-hero",
+  "alt": "The fountain courtyard in front of the Maison",
+  "source": "https://www.pexels.com/photo/14036447/",
+  "width": 2400,
+  "height": 1601
+ },
+ {
+  "slug": "about/estate",
+  "alt": "The estate gardens and villas seen through palms",
+  "source": "https://www.pexels.com/photo/14024976/",
+  "width": 2400,
+  "height": 1601
+ },
+ {
+  "slug": "about/story",
+  "alt": "The garden path leading down to the resort",
+  "source": "https://www.pexels.com/photo/14024789/",
+  "width": 2400,
+  "height": 1601
+ },
+ {
+  "slug": "about/craft",
+  "alt": "A table laid for lunch with glassware and greenery",
+  "source": "https://www.pexels.com/photo/17057025/",
+  "width": 2400,
+  "height": 1600
+ },
+ {
+  "slug": "about/nature",
+  "alt": "The island's shoreline and forested hills",
+  "source": "https://www.pexels.com/photo/11435608/",
+  "width": 2400,
+  "height": 1600
+ }
+]

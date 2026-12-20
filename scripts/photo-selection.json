@@ -1,0 +1,81 @@
+{
+  "photos": [
+    { "slug": "hero/maison-elysee", "id": "258154", "alt": "Maison Élysée at dusk: a torch-lit pool framed by palms above the Indian Ocean" },
+    { "slug": "hero/welcome-architecture", "id": "14036452", "alt": "The Maison's pale stone façade behind frangipani trees" },
+    { "slug": "hero/welcome-interior", "id": "164595", "alt": "A quiet guest room corner in warm afternoon light" },
+    { "slug": "hero/final-cta", "id": "23696832", "alt": "Sunset reflected in the resort pool beneath palms" },
+
+    { "slug": "rooms/deluxe-garden-room", "id": "7507131", "alt": "Deluxe Garden Room with sheer curtains and soft daylight" },
+    { "slug": "rooms/deluxe-garden-room-2", "id": "22469110", "alt": "King bed dressed in ivory linen with a book left open" },
+    { "slug": "rooms/deluxe-garden-room-3", "id": "34672503", "alt": "Sunlit corner of the Deluxe Garden Room with garden views" },
+    { "slug": "rooms/deluxe-garden-room-bath", "id": "36650041", "alt": "Marble bathroom with a freestanding bath and soft light" },
+
+    { "slug": "rooms/executive-ocean-suite", "id": "12652920", "alt": "Executive Ocean Suite bedroom opening to the sea" },
+    { "slug": "rooms/executive-ocean-suite-2", "id": "2725675", "alt": "Sitting area of the Executive Ocean Suite in warm neutrals" },
+    { "slug": "rooms/executive-ocean-suite-3", "id": "8134808", "alt": "Ocean Suite bedroom with a low bed and wide window" },
+    { "slug": "rooms/executive-ocean-suite-bath", "id": "33529508", "alt": "Stone bathroom with a sculptural freestanding tub" },
+
+    { "slug": "rooms/presidential-suite", "id": "5379062", "alt": "Presidential Suite bedroom with arched windows and timber floors" },
+    { "slug": "rooms/presidential-suite-2", "id": "5706134", "alt": "Formal dining room of the Presidential Suite beneath a chandelier" },
+    { "slug": "rooms/presidential-suite-3", "id": "34628299", "alt": "Second bedroom of the Presidential Suite with twin lamps" },
+    { "slug": "rooms/presidential-suite-terrace", "id": "16849864", "alt": "Terrace loungers overlooking the gardens and sea" },
+
+    { "slug": "rooms/royal-penthouse", "id": "14022458", "alt": "Royal Penthouse bedroom in warm, low evening light" },
+    { "slug": "rooms/royal-penthouse-2", "id": "261181", "alt": "Private infinity pool at the edge of the Royal Penthouse terrace" },
+    { "slug": "rooms/royal-penthouse-3", "id": "40756961", "alt": "Principal bedroom of the Royal Penthouse with a sea-facing window" },
+    { "slug": "rooms/royal-penthouse-terrace", "id": "2290754", "alt": "Rooftop poolside lounge prepared for sunset" },
+
+    { "slug": "rooms/garden-villa", "id": "41748438", "alt": "Garden Villa deck and plunge pool among tropical planting" },
+    { "slug": "rooms/garden-villa-2", "id": "10610447", "alt": "Canopy bed beside the Garden Villa pool" },
+    { "slug": "rooms/garden-villa-3", "id": "20666872", "alt": "Light-filled bedroom of the Garden Villa" },
+    { "slug": "rooms/garden-villa-pool", "id": "16744881", "alt": "Private pool and timber gazebo in the villa garden" },
+
+    { "slug": "rooms/ocean-pavilion", "id": "4089908", "alt": "Ocean Pavilion above the beach at Phuket" },
+    { "slug": "rooms/ocean-pavilion-2", "id": "14012235", "alt": "Sun loungers and calm turquoise water below the Ocean Pavilion" },
+    { "slug": "rooms/ocean-pavilion-3", "id": "30921882", "alt": "Outdoor bath surrounded by tropical plants" },
+    { "slug": "rooms/ocean-pavilion-deck", "id": "14024991", "alt": "Hammock strung between palms on the private beach" },
+
+    { "slug": "dining/elysee-restaurant", "id": "941861", "alt": "Élysée Restaurant at candlelight, tables dressed in white linen" },
+    { "slug": "dining/elysee-restaurant-2", "id": "6327536", "alt": "A tasting course of local seafood plated on marble" },
+    { "slug": "dining/le-jardin", "id": "32568165", "alt": "Le Jardin's timber dining room surrounded by foliage" },
+    { "slug": "dining/le-jardin-2", "id": "33144658", "alt": "Garden table set with wine glasses and shared plates" },
+    { "slug": "dining/azure-lounge", "id": "25358051", "alt": "Azure Lounge dining terrace above the pool at golden hour" },
+    { "slug": "dining/azure-lounge-2", "id": "2290740", "alt": "Poolside dining room with long tables and low light" },
+    { "slug": "dining/dining-hero", "id": "20184687", "alt": "The dining room before service, glassware catching the light" },
+    { "slug": "dining/chef", "id": "6845341", "alt": "A delicate seafood course finished with herbs" },
+
+    { "slug": "experiences/spa", "id": "6127261", "alt": "Outdoor spa pavilion with a linen-draped massage table" },
+    { "slug": "experiences/spa-2", "id": "35546242", "alt": "Spa treatment room lit by lanterns" },
+    { "slug": "experiences/pool", "id": "6774097", "alt": "The estate's infinity pool meeting the ocean horizon" },
+    { "slug": "experiences/beach", "id": "13081450", "alt": "White sand and turquoise water at the private beach" },
+    { "slug": "experiences/wellness", "id": "4716816", "alt": "The estate gym with timber floors and morning light" },
+    { "slug": "experiences/events", "id": "17001729", "alt": "Long banquet table dressed for a private celebration" },
+    { "slug": "experiences/private-dining", "id": "36694456", "alt": "Private dining table with seafood, wine and candles" },
+    { "slug": "experiences/experiences-hero", "id": "9845436", "alt": "Turquoise infinity pool above the reef" },
+
+    { "slug": "gallery/architecture", "id": "14036444", "alt": "The Maison's architecture reflected in a still garden pond" },
+    { "slug": "gallery/pool", "id": "13114888", "alt": "Infinity pool blending into the ocean horizon" },
+    { "slug": "gallery/suite", "id": "35747339", "alt": "A suite in beige and ivory, made up for the evening" },
+    { "slug": "gallery/dining", "id": "17057034", "alt": "Table set with crystal, linen and a single stem" },
+    { "slug": "gallery/spa", "id": "7031707", "alt": "Heated stone loungers in the spa's quiet room" },
+    { "slug": "gallery/beach", "id": "14923408", "alt": "Palm shadows on the beach at sunrise" },
+    { "slug": "gallery/garden", "id": "34056729", "alt": "A stone path winding through the frangipani garden" },
+    { "slug": "gallery/lobby", "id": "2869215", "alt": "The lobby's modern colonnade and reflecting floor" },
+    { "slug": "gallery/cocktails", "id": "24868933", "alt": "Tropical cocktails on the Azure Lounge terrace" },
+    { "slug": "gallery/bath", "id": "34684021", "alt": "A guest bathroom with a garden view" },
+    { "slug": "gallery/dinner", "id": "30455712", "alt": "An intimate dinner in the oceanfront pavilion" },
+    { "slug": "gallery/sunset", "id": "29766360", "alt": "Beach umbrellas at sunset, the tide going out" },
+
+    { "slug": "pages/rooms-hero", "id": "34645131", "alt": "A guest room at the Maison, dressed in warm neutrals" },
+    { "slug": "pages/dining-hero", "id": "33033815", "alt": "An elegant dining table set with wine and a tasting menu" },
+    { "slug": "pages/gallery-hero", "id": "5362213", "alt": "The infinity pool at midday, turquoise water meeting the sky" },
+    { "slug": "pages/about-hero", "id": "38406260", "alt": "The resort's white façades framed by palms" },
+    { "slug": "pages/contact-hero", "id": "1460138", "alt": "The entrance hall with columns and potted palms" },
+    { "slug": "pages/book-hero", "id": "14036447", "alt": "The fountain courtyard in front of the Maison" },
+
+    { "slug": "about/estate", "id": "14024976", "alt": "The estate gardens and villas seen through palms" },
+    { "slug": "about/story", "id": "14024789", "alt": "The garden path leading down to the resort" },
+    { "slug": "about/craft", "id": "17057025", "alt": "A table laid for lunch with glassware and greenery" },
+    { "slug": "about/nature", "id": "11435608", "alt": "The island's shoreline and forested hills" }
+  ]
+}

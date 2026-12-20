@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#172D27"/>
+  <rect x="6.5" y="6.5" width="51" height="51" fill="none" stroke="#B79A68" stroke-width="0.9" opacity="0.7"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="25" letter-spacing="1" fill="#F5F1E8">MÉ</text>
+</svg>

@@ -1,0 +1,70 @@
+# Photography credits
+
+Photography sourced from Pexels under the Pexels licence. No attribution is required, but we are glad to credit it here.
+
+- [hero/maison-elysee](https://www.pexels.com/photo/258154/) — Maison Élysée at dusk: a torch-lit pool framed by palms above the Indian Ocean
+- [hero/welcome-architecture](https://www.pexels.com/photo/14036452/) — The Maison's pale stone façade behind frangipani trees
+- [hero/welcome-interior](https://www.pexels.com/photo/164595/) — A quiet guest room corner in warm afternoon light
+- [hero/final-cta](https://www.pexels.com/photo/23696832/) — Sunset reflected in the resort pool beneath palms
+- [rooms/deluxe-garden-room](https://www.pexels.com/photo/7507131/) — Deluxe Garden Room with sheer curtains and soft daylight
+- [rooms/deluxe-garden-room-2](https://www.pexels.com/photo/22469110/) — King bed dressed in ivory linen with a book left open
+- [rooms/deluxe-garden-room-3](https://www.pexels.com/photo/34672503/) — Sunlit corner of the Deluxe Garden Room with garden views
+- [rooms/deluxe-garden-room-bath](https://www.pexels.com/photo/36650041/) — Marble bathroom with a freestanding bath and soft light
+- [rooms/executive-ocean-suite](https://www.pexels.com/photo/12652920/) — Executive Ocean Suite bedroom opening to the sea
+- [rooms/executive-ocean-suite-2](https://www.pexels.com/photo/2725675/) — Sitting area of the Executive Ocean Suite in warm neutrals
+- [rooms/executive-ocean-suite-3](https://www.pexels.com/photo/8134808/) — Ocean Suite bedroom with a low bed and wide window
+- [rooms/executive-ocean-suite-bath](https://www.pexels.com/photo/33529508/) — Stone bathroom with a sculptural freestanding tub
+- [rooms/presidential-suite](https://www.pexels.com/photo/5379062/) — Presidential Suite bedroom with arched windows and timber floors
+- [rooms/presidential-suite-2](https://www.pexels.com/photo/5706134/) — Formal dining room of the Presidential Suite beneath a chandelier
+- [rooms/presidential-suite-3](https://www.pexels.com/photo/34628299/) — Second bedroom of the Presidential Suite with twin lamps
+- [rooms/presidential-suite-terrace](https://www.pexels.com/photo/16849864/) — Terrace loungers overlooking the gardens and sea
+- [rooms/royal-penthouse](https://www.pexels.com/photo/14022458/) — Royal Penthouse bedroom in warm, low evening light
+- [rooms/royal-penthouse-2](https://www.pexels.com/photo/261181/) — Private infinity pool at the edge of the Royal Penthouse terrace
+- [rooms/royal-penthouse-3](https://www.pexels.com/photo/40756961/) — Principal bedroom of the Royal Penthouse with a sea-facing window
+- [rooms/royal-penthouse-terrace](https://www.pexels.com/photo/2290754/) — Rooftop poolside lounge prepared for sunset
+- [rooms/garden-villa](https://www.pexels.com/photo/41748438/) — Garden Villa deck and plunge pool among tropical planting
+- [rooms/garden-villa-2](https://www.pexels.com/photo/10610447/) — Canopy bed beside the Garden Villa pool
+- [rooms/garden-villa-3](https://www.pexels.com/photo/20666872/) — Light-filled bedroom of the Garden Villa
+- [rooms/garden-villa-pool](https://www.pexels.com/photo/16744881/) — Private pool and timber gazebo in the villa garden
+- [rooms/ocean-pavilion](https://www.pexels.com/photo/4089908/) — Ocean Pavilion above the beach at Phuket
+- [rooms/ocean-pavilion-2](https://www.pexels.com/photo/14012235/) — Sun loungers and calm turquoise water below the Ocean Pavilion
+- [rooms/ocean-pavilion-3](https://www.pexels.com/photo/30921882/) — Outdoor bath surrounded by tropical plants
+- [rooms/ocean-pavilion-deck](https://www.pexels.com/photo/14024991/) — Hammock strung between palms on the private beach
+- [dining/elysee-restaurant](https://www.pexels.com/photo/941861/) — Élysée Restaurant at candlelight, tables dressed in white linen
+- [dining/elysee-restaurant-2](https://www.pexels.com/photo/6327536/) — A tasting course of local seafood plated on marble
+- [dining/le-jardin](https://www.pexels.com/photo/32568165/) — Le Jardin's timber dining room surrounded by foliage
+- [dining/le-jardin-2](https://www.pexels.com/photo/33144658/) — Garden table set with wine glasses and shared plates
+- [dining/azure-lounge](https://www.pexels.com/photo/25358051/) — Azure Lounge dining terrace above the pool at golden hour
+- [dining/azure-lounge-2](https://www.pexels.com/photo/2290740/) — Poolside dining room with long tables and low light
+- [dining/dining-hero](https://www.pexels.com/photo/20184687/) — The dining room before service, glassware catching the light
+- [dining/chef](https://www.pexels.com/photo/6845341/) — A delicate seafood course finished with herbs
+- [experiences/spa](https://www.pexels.com/photo/6127261/) — Outdoor spa pavilion with a linen-draped massage table
+- [experiences/spa-2](https://www.pexels.com/photo/35546242/) — Spa treatment room lit by lanterns
+- [experiences/pool](https://www.pexels.com/photo/6774097/) — The estate's infinity pool meeting the ocean horizon
+- [experiences/beach](https://www.pexels.com/photo/13081450/) — White sand and turquoise water at the private beach
+- [experiences/wellness](https://www.pexels.com/photo/4716816/) — The estate gym with timber floors and morning light
+- [experiences/events](https://www.pexels.com/photo/17001729/) — Long banquet table dressed for a private celebration
+- [experiences/private-dining](https://www.pexels.com/photo/36694456/) — Private dining table with seafood, wine and candles
+- [experiences/experiences-hero](https://www.pexels.com/photo/9845436/) — Turquoise infinity pool above the reef
+- [gallery/architecture](https://www.pexels.com/photo/14036444/) — The Maison's architecture reflected in a still garden pond
+- [gallery/pool](https://www.pexels.com/photo/13114888/) — Infinity pool blending into the ocean horizon
+- [gallery/suite](https://www.pexels.com/photo/35747339/) — A suite in beige and ivory, made up for the evening
+- [gallery/dining](https://www.pexels.com/photo/17057034/) — Table set with crystal, linen and a single stem
+- [gallery/spa](https://www.pexels.com/photo/7031707/) — Heated stone loungers in the spa's quiet room
+- [gallery/beach](https://www.pexels.com/photo/14923408/) — Palm shadows on the beach at sunrise
+- [gallery/garden](https://www.pexels.com/photo/34056729/) — A stone path winding through the frangipani garden
+- [gallery/lobby](https://www.pexels.com/photo/2869215/) — The lobby's modern colonnade and reflecting floor
+- [gallery/cocktails](https://www.pexels.com/photo/24868933/) — Tropical cocktails on the Azure Lounge terrace
+- [gallery/bath](https://www.pexels.com/photo/34684021/) — A guest bathroom with a garden view
+- [gallery/dinner](https://www.pexels.com/photo/30455712/) — An intimate dinner in the oceanfront pavilion
+- [gallery/sunset](https://www.pexels.com/photo/29766360/) — Beach umbrellas at sunset, the tide going out
+- [pages/rooms-hero](https://www.pexels.com/photo/34645131/) — A guest room at the Maison, dressed in warm neutrals
+- [pages/dining-hero](https://www.pexels.com/photo/33033815/) — An elegant dining table set with wine and a tasting menu
+- [pages/gallery-hero](https://www.pexels.com/photo/5362213/) — The infinity pool at midday, turquoise water meeting the sky
+- [pages/about-hero](https://www.pexels.com/photo/38406260/) — The resort's white façades framed by palms
+- [pages/contact-hero](https://www.pexels.com/photo/1460138/) — The entrance hall with columns and potted palms
+- [pages/book-hero](https://www.pexels.com/photo/14036447/) — The fountain courtyard in front of the Maison
+- [about/estate](https://www.pexels.com/photo/14024976/) — The estate gardens and villas seen through palms
+- [about/story](https://www.pexels.com/photo/14024789/) — The garden path leading down to the resort
+- [about/craft](https://www.pexels.com/photo/17057025/) — A table laid for lunch with glassware and greenery
+- [about/nature](https://www.pexels.com/photo/11435608/) — The island's shoreline and forested hills
