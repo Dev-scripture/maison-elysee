@@ -2,8 +2,9 @@ import { useEffect, useState, type FormEvent } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { Seo } from '../lib/Seo'
 import { useAuth } from '../lib/auth'
-import { ApiError } from '../lib/api'
+import { ApiError, IS_STATIC_DEMO } from '../lib/api'
 import { SmartImage } from '../components/SmartImage'
+import { StaticNotice } from '../components/StaticNotice'
 
 function AuthAside() {
   return (
@@ -43,6 +44,10 @@ export function Login() {
 
   async function onSubmit(event: FormEvent) {
     event.preventDefault()
+    if (IS_STATIC_DEMO) {
+      setError('Guest accounts require the full-stack deployment.')
+      return
+    }
     setLoading(true)
     setError('')
     try {
@@ -78,6 +83,8 @@ export function Login() {
             <h1>Welcome back.</h1>
             <p>Sign in to view your reservations and the details of your stay.</p>
 
+            <StaticNotice compact />
+
             {error ? (
               <p className="form-error" role="alert">
                 {error}
@@ -107,8 +114,12 @@ export function Login() {
                   required
                 />
               </div>
-              <button type="submit" className="btn btn--solid btn--wide" disabled={loading}>
-                {loading ? 'Signing in' : 'Sign in'}
+              <button
+                type="submit"
+                className="btn btn--solid btn--wide"
+                disabled={loading || IS_STATIC_DEMO}
+              >
+                {IS_STATIC_DEMO ? 'Sign-in unavailable in preview' : loading ? 'Signing in' : 'Sign in'}
               </button>
             </form>
 
@@ -150,6 +161,10 @@ export function Register() {
 
   async function onSubmit(event: FormEvent) {
     event.preventDefault()
+    if (IS_STATIC_DEMO) {
+      setError('Guest accounts require the full-stack deployment.')
+      return
+    }
     const errors: Record<string, string> = {}
     if (form.name.trim().length < 2) errors.name = 'Enter your full name.'
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())) {
@@ -209,6 +224,8 @@ export function Register() {
             <span className="eyebrow">Guest account</span>
             <h1>A quiet place to keep them.</h1>
             <p>Create an account to keep your reservations and details together.</p>
+
+            <StaticNotice compact />
 
             {error ? (
               <p className="form-error" role="alert">
@@ -284,8 +301,16 @@ export function Register() {
                   onChange={(event) => update('phone', event.target.value)}
                 />
               </div>
-              <button type="submit" className="btn btn--solid btn--wide" disabled={loading}>
-                {loading ? 'Creating your account' : 'Create account'}
+              <button
+                type="submit"
+                className="btn btn--solid btn--wide"
+                disabled={loading || IS_STATIC_DEMO}
+              >
+                {IS_STATIC_DEMO
+                  ? 'Account creation unavailable in preview'
+                  : loading
+                    ? 'Creating your account'
+                    : 'Create account'}
               </button>
             </form>
 

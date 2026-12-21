@@ -1,11 +1,12 @@
 import { useState, type FormEvent } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { CONTACT_SUBJECTS, HOTEL } from '../data/content'
-import { api, ApiError } from '../lib/api'
+import { api, ApiError, IS_STATIC_DEMO } from '../lib/api'
 import { Seo } from '../lib/Seo'
 import { SmartImage } from '../components/SmartImage'
 import { Icon } from '../components/Icon'
 import { Reveal } from '../components/Reveal'
+import { StaticNotice } from '../components/StaticNotice'
 
 const initialForm = {
   name: '',
@@ -37,6 +38,10 @@ export function Contact() {
 
   async function onSubmit(event: FormEvent) {
     event.preventDefault()
+    if (IS_STATIC_DEMO) {
+      setError(`The static preview cannot send messages. Please email ${HOTEL.reservations}.`)
+      return
+    }
     setLoading(true)
     setError('')
     setSuccess('')
@@ -147,6 +152,8 @@ export function Contact() {
               us a little and we will reply within one working day.
             </p>
 
+            <StaticNotice />
+
             {success ? (
               <div className="contact-page__success" role="status">
                 <strong>Thank you.</strong> {success}
@@ -243,8 +250,12 @@ export function Contact() {
                   </Link>
                   .
                 </p>
-                <button type="submit" className="btn btn--solid" disabled={loading}>
-                  {loading ? 'Sending' : 'Send message'}
+                <button
+                  type="submit"
+                  className="btn btn--solid"
+                  disabled={loading || IS_STATIC_DEMO}
+                >
+                  {IS_STATIC_DEMO ? 'Email us directly' : loading ? 'Sending' : 'Send message'}
                 </button>
               </div>
             </form>

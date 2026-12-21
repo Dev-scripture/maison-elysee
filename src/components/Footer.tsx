@@ -1,13 +1,25 @@
 import { useState, type FormEvent } from 'react'
 import { Link } from 'react-router-dom'
 import { HOTEL } from '../data/content'
-import { api, ApiError } from '../lib/api'
+import { api, ApiError, IS_STATIC_DEMO } from '../lib/api'
 import { Icon } from './Icon'
 
 export function NewsletterForm() {
   const [email, setEmail] = useState('')
   const [status, setStatus] = useState<{ message: string; error?: boolean } | null>(null)
   const [loading, setLoading] = useState(false)
+
+  if (IS_STATIC_DEMO) {
+    return (
+      <p className="newsletter-status">
+        Newsletter signup is available in the full-stack deployment. Write to{' '}
+        <a href={`mailto:${HOTEL.reservations}`} style={{ textDecoration: 'underline' }}>
+          {HOTEL.reservations}
+        </a>
+        .
+      </p>
+    )
+  }
 
   async function onSubmit(event: FormEvent) {
     event.preventDefault()
@@ -159,11 +171,13 @@ export function Footer() {
             <ul>
               <li>{HOTEL.coordinates}</li>
               <li>Est. {HOTEL.established}</li>
-              <li>
-                <Link to="/admin" className="footer-staff-link">
-                  <Icon name="lock" size={12} /> Staff access
-                </Link>
-              </li>
+              {!IS_STATIC_DEMO ? (
+                <li>
+                  <Link to="/admin" className="footer-staff-link">
+                    <Icon name="lock" size={12} /> Staff access
+                  </Link>
+                </li>
+              ) : null}
             </ul>
           </div>
         </div>

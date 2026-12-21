@@ -1,5 +1,6 @@
 import { useState, type CSSProperties } from 'react'
 import { cx } from '../lib/format'
+import { assetUrl } from '../lib/assets'
 import { IMAGE_DIMENSIONS } from '../data/image-manifest'
 
 interface SmartImageProps {
@@ -30,12 +31,13 @@ export function SmartImage({
 }: SmartImageProps) {
   const [failed, setFailed] = useState(false)
   const dimensions = IMAGE_DIMENSIONS[src]
+  const resolvedSrc = assetUrl(src)
   const isLocalJpg = src.startsWith('/images/') && src.endsWith('.jpg')
-  const webp = isLocalJpg ? src.replace(/\.jpg$/, '.webp') : null
-  const webp800 = isLocalJpg ? src.replace(/\.jpg$/, '-800.webp') : null
-  const webp400 = isLocalJpg ? src.replace(/\.jpg$/, '-400.webp') : null
-  const jpg800 = isLocalJpg ? src.replace(/\.jpg$/, '-800.jpg') : null
-  const jpg400 = isLocalJpg ? src.replace(/\.jpg$/, '-400.jpg') : null
+  const webp = isLocalJpg ? resolvedSrc.replace(/\.jpg$/, '.webp') : null
+  const webp800 = isLocalJpg ? resolvedSrc.replace(/\.jpg$/, '-800.webp') : null
+  const webp400 = isLocalJpg ? resolvedSrc.replace(/\.jpg$/, '-400.webp') : null
+  const jpg800 = isLocalJpg ? resolvedSrc.replace(/\.jpg$/, '-800.jpg') : null
+  const jpg400 = isLocalJpg ? resolvedSrc.replace(/\.jpg$/, '-400.jpg') : null
 
   if (failed) {
     return (
@@ -60,10 +62,10 @@ export function SmartImage({
           />
         ) : null}
         <img
-          src={src}
+          src={resolvedSrc}
           srcSet={
             isLocalJpg
-              ? [jpg400 && `${jpg400} 400w`, jpg800 && `${jpg800} 800w`, `${src} 2000w`]
+              ? [jpg400 && `${jpg400} 400w`, jpg800 && `${jpg800} 800w`, `${resolvedSrc} 2000w`]
                   .filter(Boolean)
                   .join(', ')
               : undefined

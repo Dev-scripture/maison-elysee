@@ -1,4 +1,11 @@
+import { STATIC_ROOMS } from '../data/static-rooms'
+import { HOTEL } from '../data/content'
+
 export const API_BASE = import.meta.env.VITE_API_BASE || '/api'
+export const IS_STATIC_DEMO = import.meta.env.VITE_STATIC_DEMO === 'true'
+
+const STATIC_BOOKING_MESSAGE =
+  'This is the static GitHub Pages preview. Reservations are disabled here because the booking engine needs the Node API. Run the full-stack app locally, or email our reservations team.'
 
 export class ApiError extends Error {
   status: number
@@ -49,6 +56,92 @@ function query(params: Record<string, string | number | boolean | undefined | nu
   }
   const result = search.toString()
   return result ? `?${result}` : ''
+}
+
+function staticCategories() {
+  const counts = new Map<string, { category: string; count: number; order: number }>()
+  STATIC_ROOMS.forEach((room) => {
+    const existing = counts.get(room.category)
+    counts.set(room.category, {
+      category: room.category,
+      count: (existing?.count || 0) + 1,
+      order: Math.min(existing?.order ?? room.sortOrder, room.sortOrder),
+    })
+  })
+  return [...counts.values()]
+    .sort((a, b) => a.order - b.order)
+    .map(({ category, count }) => ({ category, count }))
+}
+
+function staticRooms(params: { category?: string; sort?: string; guests?: number } = {}) {
+  const category = (params.category || 'all').toLowerCase()
+  let rooms = STATIC_ROOMS.filter(
+    (room) => category === 'all' || room.category.toLowerCase() === category,
+  )
+  if (params.guests) rooms = rooms.filter((room) => room.capacity >= (params.guests || 0))
+
+  const sort = params.sort || 'recommended'
+  rooms = [...rooms].sort((a, b) => {
+    if (sort === 'price-asc') return a.priceCents - b.priceCents
+    if (sort === 'price-desc') return b.priceCents - a.priceCents
+    if (sort === 'size-desc') return b.sizeSqm - a.sizeSqm
+    if (sort === 'name-asc') return a.name.localeCompare(b.name)
+    return a.sortOrder - b.sortOrder
+  })
+  return { rooms, categories: staticCategories() }
+}
+
+function staticNights(checkIn: string, checkOut: string) {
+  const start = new Date(`${checkIn}T00:00:00Z`).getTime()
+  const end = new Date(`${checkOut}T00:00:00Z`).getTime()
+  if (Number.isNaN(start) || Number.isNaN(end)) return 0
+  return Math.round((end - start) / 86_400_000)
+}
+
+function staticQuote(room: Room, nights: number, roomsCount: number): Quote {
+  const accommodationCents = room.priceCents * nights * roomsCount
+  const taxesCents = Math.round(accommodationCents * 0.12)
+  return {
+    nights,
+    rooms: roomsCount,
+    nightlyRate: room.priceCents,
+    accommodationCents,
+    taxesCents,
+    totalCents: accommodationCents + taxesCents,
+    currency: 'usd',
+  }
+}
+
+function staticAvailability(params: {
+  checkIn: string
+  checkOut: string
+  guests: number
+  rooms?: number
+}): AvailabilityResponse {
+  const roomsCount = params.rooms || 1
+  const nights = staticNights(params.checkIn, params.checkOut)
+  if (!params.checkIn || !params.checkOut || nights < 1) {
+    throw new ApiError(400, 'Please choose valid arrival and departure dates.')
+  }
+  const rooms = STATIC_ROOMS.filter(
+    (room) => room.capacity * roomsCount >= params.guests,
+  ).map<AvailabilityRoom>((room) => ({
+    room,
+    availableUnits: room.totalUnits,
+    isAvailable: true,
+    isClosed: false,
+    quote: staticQuote(room, nights, roomsCount),
+  }))
+  return {
+    query: {
+      checkIn: params.checkIn,
+      checkOut: params.checkOut,
+      guests: params.guests,
+      rooms: roomsCount,
+    },
+    rooms,
+    availableCount: rooms.length,
+  }
 }
 
 export interface GalleryImage {
@@ -210,72 +303,176 @@ export interface GuestRecord {
 }
 
 export const api = {
-  getConfig: () => request<ConfigResponse>('/config'),
+  getConfig: (): Promise<ConfigResponse> => {
+    if (IS_STATIC_DEMO) {
+      return Promise.resolve({
+        payment: {
+          configured: false,
+          provider: null,
+          mode: 'test',
+          currency: 'usd',
+        },
+        contact: {
+          reservations: HOTEL.reservations,
+          concierge: HOTEL.concierge,
+          phone: HOTEL.phone,
+          address: HOTEL.address,
+        },
+        currency: 'usd',
+        taxRate: 0.12,
+        maxNights: 30,
+      })
+    }
+    return request<ConfigResponse>('/config')
+  },
 
-  getRooms: (params: { category?: string; sort?: string; guests?: number } = {}) =>
-    request<{ rooms: Room[]; categories: { category: string; count: number }[] }>(
+  getRooms: (params: { category?: string; sort?: string; guests?: number } = {}) => {
+    if (IS_STATIC_DEMO) return Promise.resolve(staticRooms(params))
+    return request<{ rooms: Room[]; categories: { category: string; count: number }[] }>(
       `/rooms${query(params)}`,
-    ),
+    )
+  },
 
-  getRoom: (slug: string) =>
-    request<{ room: Room; related: Room[] }>(`/rooms/${encodeURIComponent(slug)}`),
+  getRoom: (slug: string) => {
+    if (IS_STATIC_DEMO) {
+      const room = STATIC_ROOMS.find((item) => item.slug === slug)
+      if (!room) return Promise.reject(new ApiError(404, 'That room could not be found.'))
+      const related = STATIC_ROOMS.filter((item) => item.id !== room.id)
+        .sort(
+          (a, b) =>
+            Math.abs(a.priceCents - room.priceCents) -
+            Math.abs(b.priceCents - room.priceCents),
+        )
+        .slice(0, 3)
+      return Promise.resolve({ room, related })
+    }
+    return request<{ room: Room; related: Room[] }>(`/rooms/${encodeURIComponent(slug)}`)
+  },
 
   checkAvailability: (params: {
     checkIn: string
     checkOut: string
     guests: number
     rooms?: number
-  }) => request<AvailabilityResponse>(`/rooms/availability${query(params)}`),
+  }) => {
+    if (IS_STATIC_DEMO) {
+      try {
+        return Promise.resolve(staticAvailability(params))
+      } catch (error) {
+        return Promise.reject(error)
+      }
+    }
+    return request<AvailabilityResponse>(`/rooms/availability${query(params)}`)
+  },
 
-  createBooking: (payload: Record<string, unknown>) =>
-    request<BookingResponse>('/bookings', { method: 'POST', body: payload }),
+  createBooking: (payload: Record<string, unknown>) => {
+    if (IS_STATIC_DEMO) return Promise.reject(new ApiError(503, STATIC_BOOKING_MESSAGE))
+    return request<BookingResponse>('/bookings', { method: 'POST', body: payload })
+  },
 
-  getBooking: (reference: string, token?: string) =>
-    request<{ booking: Booking; payment: PaymentInfo }>(
+  getBooking: (reference: string, token?: string) => {
+    if (IS_STATIC_DEMO) {
+      return Promise.reject(
+        new ApiError(404, 'Reservations are not available in the static GitHub Pages preview.'),
+      )
+    }
+    return request<{ booking: Booking; payment: PaymentInfo }>(
       `/bookings/${encodeURIComponent(reference)}${query({ token })}`,
-    ),
+    )
+  },
 
-  getMyBookings: () => request<{ bookings: Booking[] }>('/bookings/mine'),
+  getMyBookings: () => {
+    if (IS_STATIC_DEMO) return Promise.resolve({ bookings: [] as Booking[] })
+    return request<{ bookings: Booking[] }>('/bookings/mine')
+  },
 
-  cancelBooking: (reference: string, token?: string) =>
-    request<{ booking: Booking; message: string }>(
+  cancelBooking: (reference: string, token?: string) => {
+    if (IS_STATIC_DEMO) return Promise.reject(new ApiError(503, STATIC_BOOKING_MESSAGE))
+    return request<{ booking: Booking; message: string }>(
       `/bookings/${encodeURIComponent(reference)}/cancel`,
       { method: 'POST', body: { token } },
-    ),
+    )
+  },
 
-  confirmPayment: (reference: string, sessionId: string, token?: string) =>
-    request<{ booking: Booking; payment: PaymentInfo }>(
+  confirmPayment: (reference: string, sessionId: string, token?: string) => {
+    if (IS_STATIC_DEMO) return Promise.reject(new ApiError(503, STATIC_BOOKING_MESSAGE))
+    return request<{ booking: Booking; payment: PaymentInfo }>(
       `/bookings/${encodeURIComponent(reference)}/confirm-payment`,
       { method: 'POST', body: { sessionId, token } },
-    ),
+    )
+  },
 
-  retryPayment: (reference: string, token?: string) =>
-    request<{ checkoutUrl: string }>(`/bookings/${encodeURIComponent(reference)}/pay`, {
+  retryPayment: (reference: string, token?: string) => {
+    if (IS_STATIC_DEMO) return Promise.reject(new ApiError(503, STATIC_BOOKING_MESSAGE))
+    return request<{ checkoutUrl: string }>(`/bookings/${encodeURIComponent(reference)}/pay`, {
       method: 'POST',
       body: { token },
-    }),
+    })
+  },
 
-  login: (email: string, password: string) =>
-    request<{ user: User }>('/auth/login', { method: 'POST', body: { email, password } }),
+  login: (email: string, password: string) => {
+    if (IS_STATIC_DEMO) {
+      return Promise.reject(
+        new ApiError(503, 'Guest accounts require the full-stack deployment.'),
+      )
+    }
+    return request<{ user: User }>('/auth/login', { method: 'POST', body: { email, password } })
+  },
 
-  register: (payload: { name: string; email: string; password: string; phone?: string }) =>
-    request<{ user: User }>('/auth/register', { method: 'POST', body: payload }),
+  register: (payload: { name: string; email: string; password: string; phone?: string }) => {
+    if (IS_STATIC_DEMO) {
+      return Promise.reject(
+        new ApiError(503, 'Guest accounts require the full-stack deployment.'),
+      )
+    }
+    return request<{ user: User }>('/auth/register', { method: 'POST', body: payload })
+  },
 
-  logout: () => request<{ ok: true }>('/auth/logout', { method: 'POST' }),
+  logout: () => {
+    if (IS_STATIC_DEMO) return Promise.resolve({ ok: true as const })
+    return request<{ ok: true }>('/auth/logout', { method: 'POST' })
+  },
 
-  me: () => request<{ user: User | null }>('/auth/me'),
+  me: () => {
+    if (IS_STATIC_DEMO) return Promise.resolve({ user: null })
+    return request<{ user: User | null }>('/auth/me')
+  },
 
-  updateProfile: (payload: { name: string; phone?: string }) =>
-    request<{ user: User }>('/auth/me', { method: 'PATCH', body: payload }),
+  updateProfile: (payload: { name: string; phone?: string }) => {
+    if (IS_STATIC_DEMO) {
+      return Promise.reject(
+        new ApiError(503, 'Guest accounts require the full-stack deployment.'),
+      )
+    }
+    return request<{ user: User }>('/auth/me', { method: 'PATCH', body: payload })
+  },
 
-  contact: (payload: Record<string, string>) =>
-    request<{ ok: true; message: string }>('/contact', { method: 'POST', body: payload }),
+  contact: (payload: Record<string, string>) => {
+    if (IS_STATIC_DEMO) {
+      return Promise.reject(
+        new ApiError(
+          503,
+          `The static preview cannot send messages. Please email ${HOTEL.reservations}.`,
+        ),
+      )
+    }
+    return request<{ ok: true; message: string }>('/contact', { method: 'POST', body: payload })
+  },
 
-  newsletter: (email: string, source = 'footer') =>
-    request<{ ok: true; message: string; alreadySubscribed?: boolean }>('/newsletter', {
+  newsletter: (email: string, source = 'footer') => {
+    if (IS_STATIC_DEMO) {
+      return Promise.reject(
+        new ApiError(
+          503,
+          `Newsletter signup requires the full-stack deployment. Please email ${HOTEL.reservations}.`,
+        ),
+      )
+    }
+    return request<{ ok: true; message: string; alreadySubscribed?: boolean }>('/newsletter', {
       method: 'POST',
       body: { email, source },
-    }),
+    })
+  },
 
   admin: {
     stats: () =>

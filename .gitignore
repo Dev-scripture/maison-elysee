@@ -2,8 +2,8 @@
 node_modules/
 dist/
 
-# Local data and uploaded files
-data/
+# Local data and uploaded files (root database only — not src/data)
+/data/
 server/uploads/*
 !server/uploads/.gitkeep
 

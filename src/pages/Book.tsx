@@ -11,6 +11,9 @@ import { addDays, money, nightsBetween, plural, todayISO } from '../lib/format'
 import { useAuth } from '../lib/auth'
 import { SmartImage } from '../components/SmartImage'
 import { Icon } from '../components/Icon'
+import { StaticNotice } from '../components/StaticNotice'
+import { IS_STATIC_DEMO } from '../lib/api'
+import { HOTEL } from '../data/content'
 
 const STEPS = [
   { number: 1, label: 'Dates & guests' },
@@ -221,6 +224,12 @@ export function Book() {
 
   async function onCreateBooking(event: FormEvent) {
     event.preventDefault()
+    if (IS_STATIC_DEMO) {
+      setFormError(
+        `Reservations are disabled in the static GitHub Pages preview. Please email ${HOTEL.reservations}.`,
+      )
+      return
+    }
     if (!selected) {
       setFormError('Please choose a room before continuing.')
       setStep(2)
@@ -306,6 +315,10 @@ export function Book() {
               Choose your dates, select a room and tell us who is arriving. Our team will
               confirm the details; payment is handled securely at the final step.
             </p>
+          </div>
+
+          <div style={{ marginBottom: '1.5rem' }}>
+            <StaticNotice />
           </div>
 
           {cancelled ? (
@@ -824,13 +837,22 @@ export function Book() {
                       <button type="button" className="btn btn--text" onClick={() => setStep(3)}>
                         ← Back
                       </button>
-                      <button type="submit" className="btn btn--solid" disabled={submitting}>
-                        {submitting
-                          ? 'Preparing your reservation'
-                          : payment?.configured
-                            ? 'Continue to secure payment'
-                            : 'Request this reservation'}
-                      </button>
+                      {IS_STATIC_DEMO ? (
+                        <a
+                          className="btn btn--outline"
+                          href={`mailto:${HOTEL.reservations}?subject=${encodeURIComponent('Reservation enquiry')}`}
+                        >
+                          Enquire by email
+                        </a>
+                      ) : (
+                        <button type="submit" className="btn btn--solid" disabled={submitting}>
+                          {submitting
+                            ? 'Preparing your reservation'
+                            : payment?.configured
+                              ? 'Continue to secure payment'
+                              : 'Request this reservation'}
+                        </button>
+                      )}
                     </div>
                   </form>
                 </section>

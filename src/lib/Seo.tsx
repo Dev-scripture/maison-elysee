@@ -1,4 +1,5 @@
 import { useEffect } from 'react'
+import { assetUrl } from './assets'
 
 interface SeoProps {
   title: string
@@ -39,12 +40,13 @@ export function Seo({
     setMeta('name', 'twitter:description', description)
 
     const origin = window.location.origin
-    const absoluteImage = image.startsWith('http') ? image : `${origin}${image}`
+    const base = import.meta.env.BASE_URL.replace(/\/$/, '')
+    const absoluteImage = image.startsWith('http') ? image : `${origin}${assetUrl(image)}`
     setMeta('property', 'og:image', absoluteImage)
     setMeta('name', 'twitter:image', absoluteImage)
 
     if (path) {
-      const url = `${origin}${path}`
+      const url = `${origin}${base}${path}`
       setMeta('property', 'og:url', url)
       let canonical = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]')
       if (!canonical) {

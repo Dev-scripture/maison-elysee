@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef } from 'react'
 import { createPortal } from 'react-dom'
 import { Icon } from './Icon'
+import { assetUrl } from '../lib/assets'
 
 export interface LightboxItem {
   src: string
@@ -111,7 +112,7 @@ export function Lightbox({ items, index, onClose, onIndexChange }: LightboxProps
         ) : null}
 
         <figure className="lightbox__figure">
-          <img className="lightbox__image" src={item.src} alt={item.alt} />
+          <img className="lightbox__image" src={assetUrl(item.src)} alt={item.alt} />
           {item.caption ? <figcaption className="lightbox__caption">{item.caption}</figcaption> : null}
         </figure>
 
@@ -138,7 +139,7 @@ export function Lightbox({ items, index, onClose, onIndexChange }: LightboxProps
               aria-current={thumbIndex === index ? 'true' : undefined}
               onClick={() => onIndexChange(thumbIndex)}
             >
-              <img src={thumb.src.replace(/\.jpg$/, '-400.jpg')} alt="" loading="lazy" />
+              <img src={assetUrl(thumb.src).replace(/\.jpg$/, '-400.jpg')} alt="" loading="lazy" />
             </button>
           ))}
         </div>
